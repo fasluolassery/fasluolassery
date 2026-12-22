@@ -8,17 +8,54 @@ I design and ship complete web products: the interface, the API, the database, t
 
 ### What I build
 
-**Frontends.** Next.js applications on the App Router with server components, SSR, SSG and ISR. React and Vite single-page apps, storefronts, admin dashboards and installable PWAs.
-
-**APIs and backends.** REST and GraphQL APIs in Express and NestJS with layered architecture, dependency injection and schema validation at every boundary. Queues, background jobs, real-time events and file pipelines.
-
-**Data.** Relational and document modelling on PostgreSQL, MySQL and MongoDB, with Prisma and Mongoose, Redis caching, migrations and indexing.
-
-**Content platforms.** Headless CMS builds on Payload, Sanity and Strapi: content models, page builders, editorial workflows and the sites on top.
-
-**Integrations.** Payments, enterprise procurement (SAP OCI punch-out), authentication providers, media storage, transactional email and Google APIs.
-
-**AI-assisted engineering.** MCP servers and custom tooling, agent workflows and skills, context engineering, and spec-driven delivery with verification gates.
+<table>
+<tr>
+<td width="33%" valign="top">
+<br />
+<picture><source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/nextdotjs/18181B" /><img src="https://cdn.simpleicons.org/nextdotjs/white" alt="nextdotjs" height="22" /></picture>&nbsp;&nbsp;<picture><source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/react/18181B" /><img src="https://cdn.simpleicons.org/react/white" alt="react" height="22" /></picture>&nbsp;&nbsp;<picture><source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/vite/18181B" /><img src="https://cdn.simpleicons.org/vite/white" alt="vite" height="22" /></picture>&nbsp;&nbsp;<picture><source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/tailwindcss/18181B" /><img src="https://cdn.simpleicons.org/tailwindcss/white" alt="tailwindcss" height="22" /></picture>
+<h4>Frontends</h4>
+Next.js App Router apps with server components, SSR, SSG and ISR. React and Vite SPAs, storefronts, dashboards and PWAs.
+<br /><br />
+</td>
+<td width="33%" valign="top">
+<br />
+<picture><source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/nodedotjs/18181B" /><img src="https://cdn.simpleicons.org/nodedotjs/white" alt="nodedotjs" height="22" /></picture>&nbsp;&nbsp;<picture><source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/express/18181B" /><img src="https://cdn.simpleicons.org/express/white" alt="express" height="22" /></picture>&nbsp;&nbsp;<picture><source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/nestjs/18181B" /><img src="https://cdn.simpleicons.org/nestjs/white" alt="nestjs" height="22" /></picture>&nbsp;&nbsp;<picture><source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/graphql/18181B" /><img src="https://cdn.simpleicons.org/graphql/white" alt="graphql" height="22" /></picture>
+<h4>APIs and backends</h4>
+REST and GraphQL in Express and NestJS. Layered, injected and validated at every boundary. Queues, jobs, real-time and file pipelines.
+<br /><br />
+</td>
+<td width="33%" valign="top">
+<br />
+<picture><source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/postgresql/18181B" /><img src="https://cdn.simpleicons.org/postgresql/white" alt="postgresql" height="22" /></picture>&nbsp;&nbsp;<picture><source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/mongodb/18181B" /><img src="https://cdn.simpleicons.org/mongodb/white" alt="mongodb" height="22" /></picture>&nbsp;&nbsp;<picture><source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/redis/18181B" /><img src="https://cdn.simpleicons.org/redis/white" alt="redis" height="22" /></picture>&nbsp;&nbsp;<picture><source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/prisma/18181B" /><img src="https://cdn.simpleicons.org/prisma/white" alt="prisma" height="22" /></picture>
+<h4>Data</h4>
+Relational and document modelling on PostgreSQL, MySQL and MongoDB. Prisma, Mongoose, Redis caching, migrations and indexing.
+<br /><br />
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<br />
+<picture><source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/payloadcms/18181B" /><img src="https://cdn.simpleicons.org/payloadcms/white" alt="payloadcms" height="22" /></picture>&nbsp;&nbsp;<picture><source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/sanity/18181B" /><img src="https://cdn.simpleicons.org/sanity/white" alt="sanity" height="22" /></picture>&nbsp;&nbsp;<picture><source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/strapi/18181B" /><img src="https://cdn.simpleicons.org/strapi/white" alt="strapi" height="22" /></picture>
+<h4>Content platforms</h4>
+Headless builds on Payload, Sanity and Strapi: content models, page builders, editorial workflows and the sites on top.
+<br /><br />
+</td>
+<td width="33%" valign="top">
+<br />
+<picture><source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/stripe/18181B" /><img src="https://cdn.simpleicons.org/stripe/white" alt="stripe" height="22" /></picture>&nbsp;&nbsp;<picture><source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/razorpay/18181B" /><img src="https://cdn.simpleicons.org/razorpay/white" alt="razorpay" height="22" /></picture>&nbsp;&nbsp;<picture><source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/auth0/18181B" /><img src="https://cdn.simpleicons.org/auth0/white" alt="auth0" height="22" /></picture>&nbsp;&nbsp;<picture><source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/cloudinary/18181B" /><img src="https://cdn.simpleicons.org/cloudinary/white" alt="cloudinary" height="22" /></picture>
+<h4>Integrations</h4>
+Payments, enterprise procurement (SAP OCI), auth providers, media storage, transactional email and Google APIs.
+<br /><br />
+</td>
+<td width="33%" valign="top">
+<br />
+<picture><source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/anthropic/18181B" /><img src="https://cdn.simpleicons.org/anthropic/white" alt="anthropic" height="22" /></picture>&nbsp;&nbsp;<picture><source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/claude/18181B" /><img src="https://cdn.simpleicons.org/claude/white" alt="claude" height="22" /></picture>&nbsp;&nbsp;<picture><source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/modelcontextprotocol/18181B" /><img src="https://cdn.simpleicons.org/modelcontextprotocol/white" alt="modelcontextprotocol" height="22" /></picture>&nbsp;&nbsp;<picture><source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/googlegemini/18181B" /><img src="https://cdn.simpleicons.org/googlegemini/white" alt="googlegemini" height="22" /></picture>
+<h4>AI-assisted engineering</h4>
+MCP servers and custom tooling, agent workflows and skills, context engineering, spec-driven delivery with verification gates.
+<br /><br />
+</td>
+</tr>
+</table>
 
 ---
 
