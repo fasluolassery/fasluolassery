@@ -142,17 +142,4 @@ MCP servers and custom tooling, agent workflows and skills, context engineering,
 
 ---
 
-### Selected work
-
-| Project | What it is | Stack |
-| --- | --- | --- |
-| [Outgo](https://github.com/fasluolassery/money-manager) | Personal finance PWA built spec-first, with every requirement traced to code and checked in CI | React, Express 5, MongoDB, Better Auth |
-| [project-starter](https://github.com/fasluolassery/project-starter) | Template that ships a plan, build, verify and merge workflow into every new project | Copier, GitHub Actions, Claude Code |
-| [cms-system-api](https://github.com/fasluolassery/cms-system-api) | Page-builder CMS API with dependency injection, JWT auth and media uploads | Express 5, Prisma, PostgreSQL, Inversify |
-| [foundx-crm-backend](https://github.com/fasluolassery/foundx-crm-backend) | CRM REST API with controller, service and repository layers, DTO mapping and tests | Express, MongoDB, Zod, Jest |
-| [nxtjs-scaffold](https://github.com/fasluolassery/nxtjs-scaffold) | Production Next.js frontend starter | Next.js, TypeScript, Tailwind |
-| [ts-express-scaffold](https://github.com/fasluolassery/ts-express-scaffold) | Production Express API starter | Express, TypeScript, MongoDB |
-
----
-
 [ainorax.com](https://ainorax.com) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/faslu-rahman-o) &nbsp;·&nbsp; [@ainorax-hq](https://github.com/ainorax-hq)
