@@ -1,7 +1,9 @@
+<div align="center">
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg" />
-  <img src="assets/header-dark.svg" alt="Faslu Olassery. Full-stack engineer. TypeScript, end to end." width="650" />
+  <img src="assets/header-dark.svg" alt="Faslu Olassery. Full-stack engineer. TypeScript, end to end." width="567" />
 </picture>
+</div>
 
 I design and ship complete web products: the interface, the API, the database, the CMS editors work in, and the pipeline that deploys it. I lead full-stack engineering at [Ainorax](https://ainorax.com).
 
