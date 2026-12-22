@@ -141,6 +141,10 @@ MCP servers and custom tooling, agent workflows and skills, context engineering,
 
 ### Engineering practices
 
+<details>
+<summary><b>Architecture, API design, rendering, quality, reliability, security, delivery, performance and SEO</b></summary>
+<br />
+
 | | |
 | --- | --- |
 | **Architecture** | Clean and layered architecture · Repository, service, controller · Dependency injection and IoC · Domain-driven design · Event-driven design · MVC · Monorepos and workspaces |
@@ -151,6 +155,8 @@ MCP servers and custom tooling, agent workflows and skills, context engineering,
 | **Security** | Role-based access control · Security headers and CSP · CORS and CSRF protection · Hashed credentials · Token and session auth |
 | **Delivery** | Spec-driven development · Conventional commits · Pre-commit hooks · GitHub Actions pipelines · Docker builds |
 | **Performance and SEO** | Core Web Vitals (LCP, CLS, INP) · Technical and on-page SEO · Schema.org JSON-LD · Open Graph · Dynamic sitemaps · Canonicals and redirects · GA4 and Tag Manager · WCAG accessibility |
+
+</details>
 
 ---
 
