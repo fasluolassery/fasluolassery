@@ -1,90 +1,81 @@
-# Faslu Olassery
+# Hi, I'm Faslu 👋
 
-Full-Stack TypeScript Engineer at [Ainorax](https://ainorax.com). Building web platforms, headless CMS systems, and AI-assisted development workflows.
+Full-stack TypeScript engineer at [Ainorax](https://ainorax.com), based in Kerala, India.
+I build web platforms on headless CMSs (Payload, Sanity, Strapi), the Node.js APIs behind them, and AI-assisted workflows that make shipping them faster and safer.
 
----
-
-### Current Focus
-
-- Leading full-stack product and client engineering at [@ainorax-hq](https://github.com/ainorax-hq) with Next.js, Payload CMS, Sanity, and Node.js.
-- Building [Outgo](https://github.com/fasluolassery/money-manager), a spec-driven personal finance PWA with strict requirement traceability and CI checks.
-- Designing reusable templates and AI-assisted workflows ([project-starter](https://github.com/fasluolassery/project-starter), [nxtjs-scaffold](https://github.com/fasluolassery/nxtjs-scaffold), [ts-express-scaffold](https://github.com/fasluolassery/ts-express-scaffold)).
-- Applying TDD, clean layered architecture, Technical SEO (GTM, GA4, JSON-LD, Core Web Vitals), and AI engineering workflows with MCP, custom agent skills, and context engineering.
+- 🔭 Building **[Outgo](https://github.com/fasluolassery/money-manager)**, a spec-driven personal finance PWA where every feature traces back to a requirement ID, checked in CI
+- 🧰 Maintaining starter templates I use on every client project, for both [frontend](https://github.com/fasluolassery/nxtjs-scaffold) and [backend](https://github.com/fasluolassery/ts-express-scaffold)
+- 🤖 Working with Claude Code, MCP servers and custom agent skills: plan → approve → build → verify
 
 ---
 
-### Tech Stack
+### Featured work
 
-<p>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts&theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts&theme=light" /><img src="https://skillicons.dev/icons?i=ts&theme=dark" alt="TypeScript" title="TypeScript" width="46" height="46" /></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=js&theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=js&theme=light" /><img src="https://skillicons.dev/icons?i=js&theme=dark" alt="JavaScript" title="JavaScript" width="46" height="46" /></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=html&theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=html&theme=light" /><img src="https://skillicons.dev/icons?i=html&theme=dark" alt="HTML5" title="HTML5" width="46" height="46" /></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=css&theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=css&theme=light" /><img src="https://skillicons.dev/icons?i=css&theme=dark" alt="CSS3" title="CSS3" width="46" height="46" /></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=bash&theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=bash&theme=light" /><img src="https://skillicons.dev/icons?i=bash&theme=dark" alt="Bash / Shell" title="Bash / Shell" width="46" height="46" /></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react&theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=react&theme=light" /><img src="https://skillicons.dev/icons?i=react&theme=dark" alt="React" title="React" width="46" height="46" /></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nextjs&theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=nextjs&theme=light" /><img src="https://skillicons.dev/icons?i=nextjs&theme=dark" alt="Next.js" title="Next.js" width="46" height="46" /></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=vite&theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=vite&theme=light" /><img src="https://skillicons.dev/icons?i=vite&theme=dark" alt="Vite" title="Vite" width="46" height="46" /></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=tailwind&theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=tailwind&theme=light" /><img src="https://skillicons.dev/icons?i=tailwind&theme=dark" alt="Tailwind CSS" title="Tailwind CSS" width="46" height="46" /></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=materialui&theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=materialui&theme=light" /><img src="https://skillicons.dev/icons?i=materialui&theme=dark" alt="Material UI" title="Material UI" width="46" height="46" /></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=bootstrap&theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=bootstrap&theme=light" /><img src="https://skillicons.dev/icons?i=bootstrap&theme=dark" alt="Bootstrap" title="Bootstrap" width="46" height="46" /></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=threejs&theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=threejs&theme=light" /><img src="https://skillicons.dev/icons?i=threejs&theme=dark" alt="Three.js" title="Three.js" width="46" height="46" /></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=redux&theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=redux&theme=light" /><img src="https://skillicons.dev/icons?i=redux&theme=dark" alt="Redux Toolkit" title="Redux Toolkit" width="46" height="46" /></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=rxjs&theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=rxjs&theme=light" /><img src="https://skillicons.dev/icons?i=rxjs&theme=dark" alt="RxJS" title="RxJS" width="46" height="46" /></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nodejs&theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=nodejs&theme=light" /><img src="https://skillicons.dev/icons?i=nodejs&theme=dark" alt="Node.js" title="Node.js" width="46" height="46" /></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=express&theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=express&theme=light" /><img src="https://skillicons.dev/icons?i=express&theme=dark" alt="Express.js" title="Express.js" width="46" height="46" /></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nestjs&theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=nestjs&theme=light" /><img src="https://skillicons.dev/icons?i=nestjs&theme=dark" alt="NestJS" title="NestJS" width="46" height="46" /></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=graphql&theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=graphql&theme=light" /><img src="https://skillicons.dev/icons?i=graphql&theme=dark" alt="GraphQL" title="GraphQL" width="46" height="46" /></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=postgres&theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=postgres&theme=light" /><img src="https://skillicons.dev/icons?i=postgres&theme=dark" alt="PostgreSQL" title="PostgreSQL" width="46" height="46" /></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=mongodb&theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=mongodb&theme=light" /><img src="https://skillicons.dev/icons?i=mongodb&theme=dark" alt="MongoDB" title="MongoDB" width="46" height="46" /></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=prisma&theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=prisma&theme=light" /><img src="https://skillicons.dev/icons?i=prisma&theme=dark" alt="Prisma" title="Prisma" width="46" height="46" /></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=redis&theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=redis&theme=light" /><img src="https://skillicons.dev/icons?i=redis&theme=dark" alt="Redis" title="Redis" width="46" height="46" /></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=mysql&theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=mysql&theme=light" /><img src="https://skillicons.dev/icons?i=mysql&theme=dark" alt="MySQL" title="MySQL" width="46" height="46" /></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=sqlite&theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=sqlite&theme=light" /><img src="https://skillicons.dev/icons?i=sqlite&theme=dark" alt="SQLite" title="SQLite" width="46" height="46" /></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=supabase&theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=supabase&theme=light" /><img src="https://skillicons.dev/icons?i=supabase&theme=dark" alt="Supabase" title="Supabase" width="46" height="46" /></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=rabbitmq&theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=rabbitmq&theme=light" /><img src="https://skillicons.dev/icons?i=rabbitmq&theme=dark" alt="RabbitMQ" title="RabbitMQ" width="46" height="46" /></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=docker&theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=docker&theme=light" /><img src="https://skillicons.dev/icons?i=docker&theme=dark" alt="Docker" title="Docker" width="46" height="46" /></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=aws&theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=aws&theme=light" /><img src="https://skillicons.dev/icons?i=aws&theme=dark" alt="AWS (S3, EC2, Lambda, RDS, CloudFront)" title="AWS (S3, EC2, Lambda, RDS, CloudFront)" width="46" height="46" /></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=vercel&theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=vercel&theme=light" /><img src="https://skillicons.dev/icons?i=vercel&theme=dark" alt="Vercel" title="Vercel" width="46" height="46" /></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nginx&theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=nginx&theme=light" /><img src="https://skillicons.dev/icons?i=nginx&theme=dark" alt="Nginx" title="Nginx" width="46" height="46" /></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=githubactions&theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=githubactions&theme=light" /><img src="https://skillicons.dev/icons?i=githubactions&theme=dark" alt="GitHub Actions" title="GitHub Actions" width="46" height="46" /></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=vitest&theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=vitest&theme=light" /><img src="https://skillicons.dev/icons?i=vitest&theme=dark" alt="Vitest" title="Vitest" width="46" height="46" /></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=jest&theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=jest&theme=light" /><img src="https://skillicons.dev/icons?i=jest&theme=dark" alt="Jest" title="Jest" width="46" height="46" /></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=git&theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=git&theme=light" /><img src="https://skillicons.dev/icons?i=git&theme=dark" alt="Git" title="Git" width="46" height="46" /></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=github&theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=github&theme=light" /><img src="https://skillicons.dev/icons?i=github&theme=dark" alt="GitHub" title="GitHub" width="46" height="46" /></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=pnpm&theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=pnpm&theme=light" /><img src="https://skillicons.dev/icons?i=pnpm&theme=dark" alt="pnpm" title="pnpm" width="46" height="46" /></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=npm&theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=npm&theme=light" /><img src="https://skillicons.dev/icons?i=npm&theme=dark" alt="npm" title="npm" width="46" height="46" /></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=yarn&theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=yarn&theme=light" /><img src="https://skillicons.dev/icons?i=yarn&theme=dark" alt="Yarn" title="Yarn" width="46" height="46" /></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=linux&theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=linux&theme=light" /><img src="https://skillicons.dev/icons?i=linux&theme=dark" alt="Linux" title="Linux" width="46" height="46" /></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=vscode&theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=vscode&theme=light" /><img src="https://skillicons.dev/icons?i=vscode&theme=dark" alt="VS Code" title="VS Code" width="46" height="46" /></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=postman&theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=postman&theme=light" /><img src="https://skillicons.dev/icons?i=postman&theme=dark" alt="Postman / Insomnia" title="Postman / Insomnia" width="46" height="46" /></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=figma&theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=figma&theme=light" /><img src="https://skillicons.dev/icons?i=figma&theme=dark" alt="Figma" title="Figma" width="46" height="46" /></picture>
-</p>
+<table>
+<tr>
+<td width="50%" valign="top">
 
-<details>
-<summary>View full tech stack, architecture patterns, SEO & AI workflows</summary>
+**[Outgo](https://github.com/fasluolassery/money-manager)**<br/>
+Personal finance PWA: expenses, income, recurring bills, lending and savings goals. Built spec-first with requirement IDs, decision records and CI-checked traceability.<br/>
+<sub>React · Express 5 · MongoDB · Better Auth · TanStack Query · pnpm monorepo</sub>
 
-<br />
+</td>
+<td width="50%" valign="top">
 
-#### Additional Tools & Frameworks
+**[project-starter](https://github.com/fasluolassery/project-starter)**<br/>
+A starter that comes with the workflow already set up: plan, approve, let Claude build, run the checks, merge. Projects stay linked to the template, so later improvements can reach them.<br/>
+<sub>Copier · GitHub Actions · Claude Code</sub>
 
-![Payload CMS](https://img.shields.io/badge/Payload%20CMS-111827?style=flat-square&logo=payloadcms&logoColor=white) ![Sanity](https://img.shields.io/badge/Sanity-F03E2F?style=flat-square&logo=sanity&logoColor=white) ![Strapi](https://img.shields.io/badge/Strapi-4945FF?style=flat-square&logo=strapi&logoColor=white) ![GROQ](https://img.shields.io/badge/GROQ-1E293B?style=flat-square) ![shadcn/ui](https://img.shields.io/badge/shadcn%2Fui-09090B?style=flat-square&logo=shadcnui&logoColor=white) ![Radix UI](https://img.shields.io/badge/Radix%20UI-161618?style=flat-square&logo=radixui&logoColor=white) ![Framer Motion](https://img.shields.io/badge/Framer%20Motion-0055FF?style=flat-square&logo=framer&logoColor=white) ![Chakra UI](https://img.shields.io/badge/Chakra%20UI-2C7A7B?style=flat-square&logo=chakraui&logoColor=white) ![GSAP](https://img.shields.io/badge/GSAP-1E4620?style=flat-square&logo=greensock&logoColor=white) ![EJS](https://img.shields.io/badge/EJS-3F4D12?style=flat-square&logo=ejs&logoColor=white) ![PWA](https://img.shields.io/badge/PWA-5A0FC8?style=flat-square&logo=pwa&logoColor=white) ![TanStack Query](https://img.shields.io/badge/TanStack%20Query-FF4154?style=flat-square&logo=reactquery&logoColor=white) ![TanStack Router](https://img.shields.io/badge/TanStack%20Router-111827?style=flat-square&logo=tanstack&logoColor=white) ![React Router](https://img.shields.io/badge/React%20Router-CA4245?style=flat-square&logo=reactrouter&logoColor=white) ![React Hook Form](https://img.shields.io/badge/React%20Hook%20Form-EC5990?style=flat-square&logo=reacthookform&logoColor=white) ![Zod](https://img.shields.io/badge/Zod-3E67B1?style=flat-square&logo=zod&logoColor=white) ![Axios](https://img.shields.io/badge/Axios-5A29E4?style=flat-square&logo=axios&logoColor=white) ![Zustand](https://img.shields.io/badge/Zustand-443E38?style=flat-square) ![Swagger / OpenAPI](https://img.shields.io/badge/Swagger%20%2F%20OpenAPI-335C18?style=flat-square&logo=swagger&logoColor=white) ![Pino](https://img.shields.io/badge/Pino-1B3B2B?style=flat-square&logo=pino&logoColor=white) ![Winston](https://img.shields.io/badge/Winston-334155?style=flat-square) ![Socket.io](https://img.shields.io/badge/Socket.io-010101?style=flat-square&logo=socketdotio&logoColor=white) ![InversifyJS](https://img.shields.io/badge/InversifyJS-2D3748?style=flat-square) ![JWT](https://img.shields.io/badge/JWT-111827?style=flat-square&logo=jsonwebtokens&logoColor=white) ![Better Auth](https://img.shields.io/badge/Better%20Auth-111827?style=flat-square&logo=betterauth&logoColor=white) ![NextAuth / Auth.js](https://img.shields.io/badge/NextAuth%20%2F%20Auth.js-1E293B?style=flat-square) ![Passport.js](https://img.shields.io/badge/Passport.js-1F4E23?style=flat-square&logo=passport&logoColor=white) ![Auth0](https://img.shields.io/badge/Auth0-EB5424?style=flat-square&logo=auth0&logoColor=white) ![Mongoose](https://img.shields.io/badge/Mongoose-880000?style=flat-square&logo=mongoose&logoColor=white) ![Neon](https://img.shields.io/badge/Neon-0F766E?style=flat-square&logo=neon&logoColor=white) ![Upstash](https://img.shields.io/badge/Upstash-007A5A?style=flat-square&logo=upstash&logoColor=white) ![BullMQ](https://img.shields.io/badge/BullMQ-B91C1C?style=flat-square) ![DigitalOcean](https://img.shields.io/badge/DigitalOcean-0080FF?style=flat-square&logo=digitalocean&logoColor=white) ![Railway](https://img.shields.io/badge/Railway-0B0D0E?style=flat-square&logo=railway&logoColor=white) ![Render](https://img.shields.io/badge/Render-4351E8?style=flat-square&logo=render&logoColor=white) ![Cloudinary](https://img.shields.io/badge/Cloudinary-3448C5?style=flat-square&logo=cloudinary&logoColor=white) ![PM2](https://img.shields.io/badge/PM2-2B037A?style=flat-square&logo=pm2&logoColor=white) ![Playwright](https://img.shields.io/badge/Playwright-1E6F24?style=flat-square) ![Lighthouse CI](https://img.shields.io/badge/Lighthouse%20CI-C2410C?style=flat-square&logo=lighthouse&logoColor=white) ![Storybook](https://img.shields.io/badge/Storybook-DB2777?style=flat-square) ![ESLint](https://img.shields.io/badge/ESLint-4B32C3?style=flat-square&logo=eslint&logoColor=white) ![Prettier](https://img.shields.io/badge/Prettier-2C3E50?style=flat-square&logo=prettier&logoColor=white) ![Biome](https://img.shields.io/badge/Biome-2563EB?style=flat-square&logo=biome&logoColor=white) ![Oxlint](https://img.shields.io/badge/Oxlint-1E293B?style=flat-square&logo=oxc&logoColor=white) ![Commitlint](https://img.shields.io/badge/Commitlint-111827?style=flat-square&logo=commitlint&logoColor=white) ![Husky](https://img.shields.io/badge/Husky-374151?style=flat-square) ![OpenAI API](https://img.shields.io/badge/OpenAI%20API-111827?style=flat-square) ![Claude API](https://img.shields.io/badge/Claude%20API-191919?style=flat-square&logo=anthropic&logoColor=white) ![Gemini API](https://img.shields.io/badge/Gemini%20API-1A73E8?style=flat-square&logo=googlegemini&logoColor=white) ![MCP](https://img.shields.io/badge/MCP-111827?style=flat-square&logo=modelcontextprotocol&logoColor=white) ![Razorpay](https://img.shields.io/badge/Razorpay-072654?style=flat-square&logo=razorpay&logoColor=white) ![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white) ![Google Analytics](https://img.shields.io/badge/Google%20Analytics-B45309?style=flat-square&logo=googleanalytics&logoColor=white) ![Google APIs](https://img.shields.io/badge/Google%20APIs-1A73E8?style=flat-square&logo=google&logoColor=white)
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-<br />
+**[foundx-crm-backend](https://github.com/fasluolassery/foundx-crm-backend)**<br/>
+CRM REST API with controller, service and repository layers, DTO mappers, rate limiting, Swagger docs and Jest tests.<br/>
+<sub>Node.js · Express · TypeScript · MongoDB · Zod</sub>
 
-| Area | Details |
-| --- | --- |
-| **Core Stack & Utilities** | TypeScript, JavaScript, HTML5, CSS3, SQL, Markdown, Bash / Shell, React, Next.js, Vite, Tailwind CSS, Material UI, Bootstrap, Three.js, Redux Toolkit, RxJS, Node.js, Express.js, NestJS, REST APIs, GraphQL, Multer, Nodemailer, Helmet, bcrypt, RBAC, PostgreSQL, MongoDB, Prisma, Redis, MySQL, SQLite, Supabase, RabbitMQ, Cron Jobs, Docker, Docker Compose, AWS (S3, EC2, Lambda, RDS, CloudFront), Vercel, Nginx, GitHub Actions, Vitest, Jest, Supertest, Dependency Cruiser, Git, GitHub, pnpm, npm, Yarn, Linux, Copier, VS Code, Postman / Insomnia, Figma |
-| **AI Engineering** | Model Context Protocol (MCP) & Custom Tooling, Agentic Coding Workflows & Custom Skills (CLAUDE.md, AGENTS.md, SKILL.md, subagents), Context Engineering, Spec-Driven AI Development & Verification Gates, OpenAI / Anthropic Claude / Gemini APIs |
-| **Architecture & Patterns** | TDD (Test-Driven Development), Spec-Driven Development, Clean / Layered Architecture, Repository-Service-Controller, Dependency Injection / IoC, MVC Architecture, Monorepos / Workspaces, Event-Driven Architecture, Domain-Driven Design (DDD), SSR / SSG / ISR, React Server Components, RESTful API Design, API Versioning & Pagination, Caching Strategies (Redis / HTTP), Rate Limiting & Throttling, Idempotency Patterns |
-| **SEO & Analytics** | Google Tag Manager (GTM), Google Analytics (GA4), Technical SEO, On-Page SEO, Schema.org / JSON-LD, Open Graph & Meta Tags, Dynamic Sitemaps & robots.txt, Canonical URLs & Redirects, Core Web Vitals (LCP, CLS, INP), Lighthouse Optimization, Web Accessibility (a11y / WCAG), Image & Bundle Optimization, Google Search Console, Meta Pixel, Tag & Consent Management |
-| **Quality Practices** | Strict Type Safety, Runtime Schema Validation, Centralized Error Handling, Structured Logging, Security Headers (Helmet / CSP), CORS & CSRF Protection, Unit / Integration / E2E / Contract Testing, Conventional Commits, Git Hooks & Pre-Commit Gates, CI Quality Gates, Dependency Boundary Checks, Code Duplication Checks, Optimistic UI & Resilient Fetching, Form & Accessible UI Patterns, Database Migrations & Indexing, Graceful Shutdown & Health Checks |
+</td>
+<td width="50%" valign="top">
 
-</details>
+**[cms-system-api](https://github.com/fasluolassery/cms-system-api)**<br/>
+Page-builder CMS API with InversifyJS dependency injection, JWT auth, Pino logging and file uploads.<br/>
+<sub>Express 5 · Prisma · PostgreSQL · Inversify</sub>
+
+</td>
+</tr>
+</table>
+
+Also: [ts-express-scaffold](https://github.com/fasluolassery/ts-express-scaffold) · [nxtjs-scaffold](https://github.com/fasluolassery/nxtjs-scaffold) · [auth-platform-api](https://github.com/fasluolassery/auth-platform-api) · [strapi-system](https://github.com/fasluolassery/strapi-system) · [leet-code](https://github.com/fasluolassery/leet-code)
+
+---
+
+### What I work with
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts,react,nextjs,tailwind,nodejs,express,nestjs,postgres,mongodb,prisma,redis,docker,githubactions,vercel&theme=light" />
+  <img src="https://skillicons.dev/icons?i=ts,react,nextjs,tailwind,nodejs,express,nestjs,postgres,mongodb,prisma,redis,docker,githubactions,vercel&theme=dark" alt="TypeScript, React, Next.js, Tailwind CSS, Node.js, Express, NestJS, PostgreSQL, MongoDB, Prisma, Redis, Docker, GitHub Actions, Vercel" />
+</picture>
+
+![Payload CMS](https://img.shields.io/badge/Payload%20CMS-111827?style=flat-square&logo=payloadcms&logoColor=white)
+![Sanity](https://img.shields.io/badge/Sanity-F03E2F?style=flat-square&logo=sanity&logoColor=white)
+![Strapi](https://img.shields.io/badge/Strapi-4945FF?style=flat-square&logo=strapi&logoColor=white)
+![Zod](https://img.shields.io/badge/Zod-3E67B1?style=flat-square&logo=zod&logoColor=white)
+![TanStack Query](https://img.shields.io/badge/TanStack%20Query-FF4154?style=flat-square&logo=reactquery&logoColor=white)
+![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white)
+![Jest](https://img.shields.io/badge/Jest-C21325?style=flat-square&logo=jest&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP-111827?style=flat-square&logo=modelcontextprotocol&logoColor=white)
+
+### How I work
+
+- **Spec first:** requirements get IDs, decisions get records, and CI checks that the code matches both.
+- **Layered and tested:** controller, service and repository layers, validation at the edges, TDD where it pays off.
+- **Fast and findable:** technical SEO, structured data, GA4/GTM and Core Web Vitals are part of every client site.
 
 ---
 
 ### Connect
 
-- Organization: [ainorax-hq](https://github.com/ainorax-hq) · [ainorax.com](https://ainorax.com)
-- LinkedIn: [faslu-rahman-o](https://www.linkedin.com/in/faslu-rahman-o)
-- Instagram: [faslu.o](https://www.instagram.com/faslu.o)
+[![Website](https://img.shields.io/badge/ainorax.com-111827?style=for-the-badge&logo=googlechrome&logoColor=white)](https://ainorax.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/faslu-rahman-o)
+[![GitHub org](https://img.shields.io/badge/@ainorax--hq-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ainorax-hq)
