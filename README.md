@@ -151,7 +151,7 @@ MCP servers and custom tooling, agent workflows and skills, context engineering,
 ### Activity
 
 <div align="center">
-<picture><source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=fasluolassery&hide_border=true&background=00000000&date_format=M%20j%5B%2C%20Y%5D&stroke=D4D4D8&ring=18181B&fire=18181B&currStreakNum=18181B&sideNums=18181B&currStreakLabel=18181B&sideLabels=52525B&dates=71717A" /><img src="https://streak-stats.demolab.com/?user=fasluolassery&hide_border=true&background=00000000&date_format=M%20j%5B%2C%20Y%5D&stroke=3F3F46&ring=FAFAFA&fire=FAFAFA&currStreakNum=FAFAFA&sideNums=FAFAFA&currStreakLabel=FAFAFA&sideLabels=A1A1AA&dates=71717A" alt="GitHub contribution streak for fasluolassery" width="640" /></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?card_width=846&card_height=170&user=fasluolassery&hide_border=true&background=00000000&date_format=M%20j%5B%2C%20Y%5D&stroke=D4D4D8&ring=18181B&fire=18181B&currStreakNum=18181B&sideNums=18181B&currStreakLabel=18181B&sideLabels=52525B&dates=71717A" /><img src="https://streak-stats.demolab.com/?card_width=846&card_height=170&user=fasluolassery&hide_border=true&background=00000000&date_format=M%20j%5B%2C%20Y%5D&stroke=3F3F46&ring=FAFAFA&fire=FAFAFA&currStreakNum=FAFAFA&sideNums=FAFAFA&currStreakLabel=FAFAFA&sideLabels=A1A1AA&dates=71717A" alt="GitHub contribution streak for fasluolassery" width="100%" /></picture>
 </div>
 
 ---
