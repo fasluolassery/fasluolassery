@@ -1,7 +1,7 @@
 <div align="center">
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg" />
-  <img src="assets/header-dark.svg" alt="Faslu Olassery. Full-stack engineer. TypeScript, end to end." width="567" />
+  <img src="assets/header-dark.svg" alt="Faslu Olassery. Full-stack engineer. TypeScript, end to end." width="440" />
 </picture>
 </div>
 
